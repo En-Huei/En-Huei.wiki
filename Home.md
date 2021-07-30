@@ -5,7 +5,7 @@ Welcome to the En-Huei wiki!
 ####   四級標題 :  
 
 [連結文字](http://news.4399.com/seer/ssxxk/http://news.4399.com/seer/ssxxk/)
-[[連結|https://github.com/En-Huei/En-Huei/wiki/Home/_edit#%E4%B8%80]]
+[[連結|https://github.com/En-Huei/En-Huei/wiki#%E4%B8%80]]
 
 **粗體**
 _斜體_
