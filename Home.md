@@ -1,5 +1,8 @@
 Welcome to the En-Huei_Seer wiki!
 # _賽爾號_清倉精靈盤點_ :|  
+[[倉庫總匯|https://github.com/En-Huei/En-Huei/wiki#%E7%B8%BD%E5%8C%AF-]]  
+[[PVE|https://github.com/En-Huei/En-Huei/wiki#pve-]]
+[[PVP|https://github.com/En-Huei/En-Huei/wiki#pvp-]]
 ```
 時至今日，賽爾號已經轉變了許多，精靈數量、風格、複雜度也上了一個層次
 介於懷舊與競技之間，我想我需要一份對於自身精靈資源的彙整
